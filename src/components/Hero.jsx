@@ -66,7 +66,7 @@ function Hero() {
   return (
     <section
       id="home"
-      className="montserrat-font mx-auto grid w-full max-w-7xl items-center gap-12 px-6 py-12 text-white lg:min-h-[calc(100vh-5rem)] lg:grid-cols-[1.15fr_1fr] lg:gap-8 lg:py-20"
+      className="mx-auto grid w-full max-w-7xl items-center gap-12 px-6 py-12 text-white lg:min-h-[calc(100vh-5rem)] lg:grid-cols-[1.15fr_1fr] lg:gap-8 lg:py-20"
     >
       {/* Text */}
       <motion.div

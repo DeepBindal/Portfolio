@@ -46,7 +46,7 @@ const ContactMe = () => {
   return (
     <section
       id="contact"
-      className="text-white montserrat-font py-20 px-4"
+      className="text-white py-20 px-4"
     >
       <div className="max-w-5xl mx-auto">
 

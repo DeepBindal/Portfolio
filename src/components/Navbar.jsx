@@ -4,6 +4,7 @@ import { Link } from "react-scroll";
 // Single source of truth for the nav items. Add or reorder links here.
 const NAV_LINKS = [
   { to: "home", label: "Home" },
+  { to: "about", label: "About" },
   { to: "skills", label: "Skills" },
   { to: "experience", label: "Experience" },
   { to: "portfolio", label: "Portfolio" },
@@ -43,7 +44,7 @@ function Navbar() {
 
   return (
     <header
-      className={`sticky top-0 z-50 w-full montserrat-font transition-colors duration-300 ${
+      className={`sticky top-0 z-50 w-full transition-colors duration-300 ${
         scrolled || isOpen
           ? "bg-black/60 backdrop-blur-md border-b border-white/10"
           : "bg-transparent border-b border-transparent"

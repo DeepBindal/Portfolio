@@ -27,6 +27,13 @@ export const skills = [
 
 export const projects = [
   {
+    title: "Evently",
+    link: "https://evently-tau-rose.vercel.app/",
+    image: "/projects/Evently.png",
+    description: `A full stack event management platform where users can create, browse and purchase tickets to their favourite events featuring seamless payment processing through Stripe.
+`,
+  },
+  {
     title: "SciSphere",
     link: "https://scisphere.vercel.app/",
     image: "/projects/SciSphereImg.png",
@@ -51,19 +58,5 @@ export const projects = [
     link: "https://musclemart.vercel.app/",
     image: "/projects/MuscleMartImg.png",
     description: `An e-commerce platform for gym supplements and accessories allowing users to purchase their favourite products from a variety of brands.`,
-  },
-  {
-    title: "Progress Pulse",
-    link: "https://progress-pulse-ashy.vercel.app/",
-    image: "/projects/ProgressPulse.png",
-    description: `A workout tracker web app to Achieve your fitness goals with personalized workout plans, progress tracking, performance analysis and Ai assisted workouts.
-`,
-  },
-  {
-    title: "Evently",
-    link: "https://evently-tau-rose.vercel.app/",
-    image: "/projects/Evently.png",
-    description: `A full stack event management platform where users can create, browse and purchase tickets to their favourite events featuring seamless payment processing through Stripe.
-`,
   },
 ];
