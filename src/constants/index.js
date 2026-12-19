@@ -37,7 +37,7 @@ export const projects = [
     title: "SciSphere",
     link: "https://scisphere.vercel.app/",
     image: "/projects/SciSphereImg.png",
-    description: 'Dynamic science blogging platform, curating and publishing engaging content across diverse scientific disciplines, along with communities for specific talking points.'
+    description: 'Dynamic blogging platform, curating & publishing content across diverse disciplines, along with communities for specific talking points.'
   },
   {
     title: "RoomRoam",
@@ -50,7 +50,7 @@ export const projects = [
     title: "Promptopia",
     link: "https://promptopia-eosin-five.vercel.app/",
     image: "/projects/PromptopiaImg.png",
-    description: `Users can effortlessly discover, create, edit, and delete AI prompts, all showcased on personalized profile pages that highlight individual contributions.
+    description: `Users can effortlessly discover, create, edit, and delete AI prompts, all showcased on personalized profile pages.
 `,
   },
   {

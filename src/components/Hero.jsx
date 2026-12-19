@@ -5,7 +5,7 @@ import { Link } from "react-scroll";
 
 // Edit your details here.
 const PROFILE = {
-  name: "Your Name",
+  name: "Deep Bindal",
   image: "/PPImage.jpg", 
   resume: "https://drive.google.com/file/d/1NXR-J7qUnAvh4P81V7KswimY2jvUOXFh/view?usp=drive_link", 
   github: "https://github.com/DeepBindal",
